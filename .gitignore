@@ -1,0 +1,14 @@
+(
+echo .ipynb_checkpoints/
+echo __pycache__/
+echo *.py[cod]
+echo *.sqlite
+echo *.db
+echo .DS_Store
+echo Thumbs.db
+) > .gitignore
+
+git rm -r --cached .ipynb_checkpoints
+git add .gitignore
+git commit -m "Add .gitignore and untrack Jupyter checkpoints"
+
